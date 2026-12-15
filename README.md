@@ -1,5 +1,7 @@
 # 吞星 · Star Eater
 
+另一个作品 [《潮生》TIDAL](TIDAL/README.md) 是一部 36 秒的代码动画，提供 1080p 和 4K 两种版本。
+
 WebGL2 实时黑洞与吸积盘互动作品。单页运行、零外部依赖，内置约 30KB 可嵌入引擎。
 
 ![预览](preview.png)

@@ -1,7 +1,9 @@
 # 本地过程产物（验收截图、试跑脚本、素材缓存）
 .proof/
-TIDAL/
+TIDAL/TIDAL-source.zip
 .worklibs/
 *.mp4
+!TIDAL/TIDAL-1080p.mp4
+!TIDAL/TIDAL-4K.mp4
 __pycache__/
 node_modules/
