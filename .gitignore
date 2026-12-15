@@ -1,0 +1,7 @@
+# 本地过程产物（验收截图、试跑脚本、素材缓存）
+.proof/
+TIDAL/
+.worklibs/
+*.mp4
+__pycache__/
+node_modules/
